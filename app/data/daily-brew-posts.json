@@ -1,5 +1,61 @@
 [
   {
+    "slug": "daily-brew-your-customers-are-hanging-up-before-you-even-answer-heres-w-2026-11-29",
+    "title": "Your Customers Are Hanging Up Before You Even Answer — Here's Why",
+    "excerpt": "Call deflection sounds great until it's costing you money. We're talking about what's actually happening when businesses push callers to AI and self-service.",
+    "category": "Daily Brew",
+    "date": "November 29, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So here's something that caught my eye today, and I think it matters more than people realize: everyone's obsessed with call deflection right now. That's the thing where businesses try to send callers to self-service options, AI, or callbacks instead of actually picking up the phone. Sounds efficient, right? But here's where it gets real — if you do it wrong, you're literally training your customers to call someone else."
+      },
+      {
+        "type": "h2",
+        "text": "What Call Deflection Actually Is (and Why It Went Mainstream)"
+      },
+      {
+        "type": "p",
+        "text": "Call deflection isn't new, but it's definitely having a moment. The idea is simple: reduce the volume of calls hitting your team by offering alternatives. So instead of someone waiting 10 minutes to talk to a person, they get directed to your FAQ, an automated system, or offered a callback for later. The thinking goes — fewer live calls means lower costs and faster resolutions."
+      },
+      {
+        "type": "p",
+        "text": "On paper? Makes sense. In reality? It depends entirely on how you do it, and most businesses are doing it wrong."
+      },
+      {
+        "type": "h2",
+        "text": "The Problem Nobody Talks About"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Customers feel ignored when you push them away from human contact — especially on the first interaction",
+          "Self-service only works if the answer to their problem is actually in your self-service system (spoiler: it usually isn't)",
+          "AI can handle some things, but it fails fast when the customer has anything outside the basic script",
+          "Callbacks sound nice in theory, but if you call back at the wrong time or don't follow through, you've now lost trust AND the sale"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Here's the thing: call deflection can work. But only when it's framed as giving customers OPTIONS, not when it feels like you're trying to avoid them."
+      },
+      {
+        "type": "h2",
+        "text": "So What Should You Actually Do?"
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Before you implement any deflection strategy, ask yourself: Would I want to use this if I were calling? If the answer is 'no,' don't do it. Your customers aren't lazy — they're calling because they have a real problem. Some of them will solve it on their own if it's genuinely easy. Most of them still want to talk to a human. Make that the priority, then use deflection to handle the people who actually prefer the alternative. And if you're deflecting because you're understaffed? That's a different problem you need to solve first."
+      },
+      {
+        "type": "p",
+        "text": "The businesses winning right now aren't the ones pushing the hardest to deflect calls. They're the ones making it stupid easy to reach a real person, while also offering self-service for the people who want it. That's not marketing spin — that's just what works."
+      }
+    ]
+  },
+  {
     "slug": "daily-brew-your-customer-service-ai-is-probably-drowning-in-tool-chaos-2026-11-28",
     "title": "Your Customer Service AI Is Probably Drowning in Tool Chaos (And How to Fix It)",
     "excerpt": "Here's why throwing AI at your customer support doesn't work unless you get this one thing right first.",
