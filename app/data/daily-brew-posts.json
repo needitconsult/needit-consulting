@@ -1,5 +1,56 @@
 [
   {
+    "slug": "daily-brew-your-customers-are-hanging-up-before-they-even-callheres-why-2026-11-30",
+    "title": "Your Customers Are Hanging Up Before They Even Call—Here's Why",
+    "excerpt": "Call deflection sounds great on paper, but there's a human cost that most small businesses aren't thinking about.",
+    "category": "Daily Brew",
+    "date": "November 30, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So I've been reading about this thing called call deflection—basically, it's when companies try to route callers away from talking to an actual human. Send them to self-service options, AI chatbots, callbacks, whatever. And I get it, I do. Phone calls are expensive. Your team is slammed. Everyone's trying to do more with less."
+      },
+      {
+        "type": "p",
+        "text": "But here's what caught my attention: there's this growing conversation in the VoIP and customer service space about how to actually *balance* call deflection with not making your customers feel like you don't want to talk to them. Because spoiler alert—if you make people jump through too many hoops just to reach a human, they're not going to stick around."
+      },
+      {
+        "type": "h2",
+        "text": "The Trade-Off Nobody Wants to Talk About"
+      },
+      {
+        "type": "p",
+        "text": "Call deflection can work. Moving simple questions to self-service saves money and time. Using AI or callbacks for certain scenarios is smart. But—and this is a big but—it only works if your customers actually feel heard. If someone calls your business and immediately feels like they're being routed to a robot instead of a person who can help them, you've just told them they're not worth your time."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Customers who reach a human faster have better experiences and are more likely to stay loyal",
+          "Over-automating creates friction when people have real problems that need real solutions",
+          "Call deflection without strategy makes your business look like it doesn't have its act together"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "The real tension: you want to cut call volume AND keep customers happy. These aren't the same thing unless you do it right."
+      },
+      {
+        "type": "h2",
+        "text": "So What Actually Works?"
+      },
+      {
+        "type": "p",
+        "text": "Smart businesses aren't choosing between automation or human service—they're combining them thoughtfully. They use AI and self-service for things that genuinely don't need a person: checking an order status, resetting a password, scheduling a callback. But the second something needs judgment, context, or empathy? A human answers the phone. Fast."
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Before you implement call deflection, ask yourself: would *I* want to interact with this experience as a customer? If the answer is 'no,' it's probably not ready. Use automation to make life easier for people who need help, not to hide from them. Your phone system should feel like it's working *for* your customers, not against them."
+      }
+    ]
+  },
+  {
     "slug": "daily-brew-your-customers-are-hanging-up-before-you-even-answer-heres-w-2026-11-29",
     "title": "Your Customers Are Hanging Up Before You Even Answer — Here's Why",
     "excerpt": "Call deflection sounds great until it's costing you money. We're talking about what's actually happening when businesses push callers to AI and self-service.",
