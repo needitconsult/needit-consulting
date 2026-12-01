@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-phone-system-is-about-to-get-weird-and-you-should-know-2026-12-01",
+    "title": "Your Phone System Is About to Get Weird (And You Should Know Why)",
+    "excerpt": "AI voice agents are moving from sci-fi to your actual business phone line — and they're not what you think they are.",
+    "category": "Daily Brew",
+    "date": "December 1, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "Alright, real talk: AI voice agents are becoming a thing in business phone systems, and I need to walk you through what that actually means because there's a lot of hype mixed in with some genuinely useful stuff."
+      },
+      {
+        "type": "p",
+        "text": "So here's what's happening. Your phone system — whether you're using cloud-based VoIP or something more traditional — is starting to offer AI that can literally answer calls and handle customer interactions without a human jumping in. Not chatbots. Not robots that transfer you to a human. I'm talking about AI that can have an actual conversation, understand context, and solve real problems over the phone."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters to You (Beyond the Cool Factor)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Call volume that's crushing you right now could be handled automatically — think appointment confirmations, order status checks, basic billing questions",
+          "Your team stops getting interrupted by routine calls, which means they can actually focus on work that needs a real person",
+          "Customers get answers immediately instead of waiting in a queue or leaving voicemails that take three days to return",
+          "You're collecting better data about what customers actually need, which helps you run your business smarter"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Here's the thing nobody talks about enough: AI voice agents aren't about replacing your team. They're about making your team actually useful instead of burnt out."
+      },
+      {
+        "type": "h2",
+        "text": "The Honest Tradeoffs"
+      },
+      {
+        "type": "p",
+        "text": "Before you get excited, let's talk about what still doesn't work great. AI voice agents are still spotty at handling angry customers or complex problems with lots of context. They can mishear things. And sometimes customers just want to talk to a person — which is totally fair. You need a system that knows when to hand off to a human, and that handoff needs to work smoothly or you've actually made your customer experience worse."
+      },
+      {
+        "type": "p",
+        "text": "Also, there's a trust thing. Some customers are going to feel weird talking to AI. That's not going to change overnight. So if you jump straight to \"all our calls go through AI first,\" you might catch some heat. The businesses winning right now are the ones being thoughtful about where AI actually helps and where it shouldn't be."
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "If you're drowning in calls about basic stuff — appointment reminders, password resets, invoice questions — start there. Test AI voice agents on the low-stakes calls first. See what actually works for your business before you bet the farm on it. And be honest with your customers about when they're talking to AI. That transparency builds more trust than trying to trick them into thinking they reached a human."
+      },
+      {
+        "type": "p",
+        "text": "This is one of those moments where the tech is real and useful, but it's not a magic wand. Your move is to get practical about it — figure out which calls AI can actually handle in your business, make sure the handoff to humans works, and treat it as a tool that makes your team stronger, not a replacement for them. Because honestly? A well-implemented AI system plus a good team is what actually wins."
+      }
+    ]
+  }
+]
