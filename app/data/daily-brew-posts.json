@@ -1,5 +1,63 @@
 [
   {
+    "slug": "daily-brew-your-caller-id-is-basically-your-businesss-reputation-and-it-2026-12-02",
+    "title": "Your Caller ID Is Basically Your Business's Reputation — And It Might Be Tanked Right Now",
+    "excerpt": "If your calls are getting flagged as spam before anyone even picks up, you've got a serious problem. Here's why it's happening and how to fix it.",
+    "category": "Daily Brew",
+    "date": "December 2, 2026",
+    "readTime": "3 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So real talk: your phone number might be getting blacklisted, and you probably don't even know it. I'm talking about caller ID reputation — which is basically how the phone networks decide whether your call is legit or spam. And if yours is tanked, your customers aren't even getting to ring your phone. They're seeing a giant red warning that says \"Potential Spam\" and hanging up before you get a word in."
+      },
+      {
+        "type": "p",
+        "text": "This is especially rough for sales teams and service businesses that do a lot of outbound calling. Imagine your rep making 50 calls a day and 40 of them get flagged before anyone even hears their voice. That's not just annoying — that's money walking out the door."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Is Happening (And Why You Should Care)"
+      },
+      {
+        "type": "p",
+        "text": "Here's the thing: phone carriers and networks have gotten really aggressive about filtering spam. They're using algorithms that look at calling patterns, complaint rates, and a bunch of other signals to decide if you're a robot spammer or a real business. And if you don't actively manage your reputation, you can get flagged pretty easily — even if you're doing everything right."
+      },
+      {
+        "type": "list",
+        "items": [
+          "High call volumes from a new number look suspicious to carriers — they think you're a spam operation",
+          "Unanswered calls and quick hangups trigger red flags (because spammers do that a lot)",
+          "If people mark your calls as spam, even a few times, your reputation takes a hit",
+          "If you're using a shared VoIP number or inherited one from someone else, you might be paying for their mistakes"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "The result? Your legitimate calls don't get through. Your customers miss important updates. Your sales team's efforts disappear into the void. And you have no idea why."
+      },
+      {
+        "type": "h2",
+        "text": "What You Actually Need to Do About It"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Get your number authenticated — this means setting up STIR/SHAKEN (yes, really) and other authentication protocols that tell carriers your number is real. It's not optional anymore; it's basic hygiene.",
+          "Monitor your reputation actively — there are services that track how many times your number gets flagged as spam, and you should be checking that regularly",
+          "Keep your call patterns reasonable — don't go from zero calls to a thousand calls overnight. Ramp up gradually and stay consistent",
+          "Make it easy for people to opt out or report legitimate calls — if someone marks you as spam by accident, the damage sticks around",
+          "If you're using a phone service provider, make sure they're handling authentication on the backend. This should be standard, but always confirm"
+        ]
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Don't wait until your calls stop getting through to care about this. Set up caller ID authentication now, before it becomes a problem. If you're with a VoIP provider, ask them point-blank: 'Are you handling STIR/SHAKEN for us?' If they say 'What's that?' or 'We're working on it,' that's a red flag. This is solved tech — your provider should have it locked down. And if you do outbound calls for sales or service, start monitoring your reputation score like it's your credit score. Because honestly? It kind of is."
+      }
+    ]
+  },
+  {
     "slug": "daily-brew-your-phone-system-is-about-to-get-weird-and-you-should-know-2026-12-01",
     "title": "Your Phone System Is About to Get Weird (And You Should Know Why)",
     "excerpt": "AI voice agents are moving from sci-fi to your actual business phone line — and they're not what you think they are.",
