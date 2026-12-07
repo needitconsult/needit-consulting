@@ -1,1 +1,63 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-customers-are-hanging-up-before-you-even-answer-heres-w-2026-12-07",
+    "title": "Your Customers Are Hanging Up Before You Even Answer — Here's Why",
+    "excerpt": "Call handling isn't just about picking up the phone anymore — it's about knowing *why* people are calling and what happens when you miss it.",
+    "category": "Daily Brew",
+    "date": "December 7, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So I've been digging through what's actually keeping small business owners up at night, and something keeps popping up: they're missing calls from people who actually want to buy from them. Not because they're not trying, but because nobody's teaching them *how* to handle the volume and complexity of calls anymore. It's not 2005 — this is a different problem now."
+      },
+      {
+        "type": "p",
+        "text": "Here's what's changed: a customer calling your business today isn't just calling to chat. They're calling because they've already Googled you, checked your reviews, maybe even looked at your pricing. They're *warm* — they're ready to move. And if you don't pick up, or if you pick up and fumble it, they're gone. Literally gone. They'll call your competitor in about 30 seconds."
+      },
+      {
+        "type": "h2",
+        "text": "Why Missing Calls Is Actually Costing You Real Money"
+      },
+      {
+        "type": "p",
+        "text": "Let's get specific. The data is pretty clear: high-value inbound calls are your *best* lead source because those people came to you. You didn't have to hunt them down. But if your team is drowning or your phone system is stuck in the past, you're not even seeing those calls come in."
+      },
+      {
+        "type": "list",
+        "items": [
+          "You can't see who's calling before you pick up (no caller info, no history with that person)",
+          "Your team doesn't know why that person is calling before they answer",
+          "You're not routing calls to the right person — so a customer who needs sales ends up talking to billing",
+          "You have no idea which calls matter most when volume spikes"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Studies show that businesses miss 30–40% of inbound calls during normal business hours. For a service business, that's 30–40% of your warmest leads, just gone."
+      },
+      {
+        "type": "h2",
+        "text": "What Actually Works (And What Doesn't)"
+      },
+      {
+        "type": "p",
+        "text": "The old playbook was: hire more people. But that's not the answer anymore, and honestly, it's expensive and messy. What actually moves the needle is making sure your phone system *works for* your team, not against them."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Call transcription and summaries — so you know what a caller asked before you pick up the next one, and you don't lose context when things get busy",
+          "Smart routing — sending calls to the right person based on what the customer needs, not just whoever's available",
+          "Call recordings and tracking — so you can actually *see* where calls are getting dropped and why",
+          "Integration with your CRM or business data — so your team has the caller's history right there while the phone's ringing"
+        ]
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "If you're not using a modern cloud-based phone system with call handling features built in, you're leaving money on the table. This isn't about being fancy — it's about basic survival in a world where customers expect to actually reach someone. Start by auditing your current system: How many calls are you actually missing? Where are they getting dropped? Then find a solution that gives your team visibility into *why* calls matter. That's the game right there."
+      }
+    ]
+  }
+]
