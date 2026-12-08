@@ -1,5 +1,61 @@
 [
   {
+    "slug": "daily-brew-your-teams-call-center-is-about-to-get-weird-in-a-good-way-2026-12-08",
+    "title": "Your Team's Call Center Is About to Get Weird (In a Good Way)",
+    "excerpt": "AI voice agents are moving beyond \"sorry, please hold\" and actually solving customer problems on their own — and small businesses need to know what that means for their operation.",
+    "category": "Daily Brew",
+    "date": "December 8, 2026",
+    "readTime": "3 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So here's something that caught my eye today, and I think it matters more than you'd think: AI voice agents are getting *really* good at handling actual customer calls without handing them off to a human the second things get remotely complicated. I'm not talking about those robotic phone trees where you scream \"REPRESENTATIVE\" into the void. I mean agents that can actually understand what your customer needs, make decisions, and solve problems on their own."
+      },
+      {
+        "type": "p",
+        "text": "This isn't some future thing anymore. It's happening now, and there's this push to get small businesses paying attention to how their contact centers can evolve. And look — I get it. You've probably got your hands full just keeping your current team staffed and trained. The last thing you need is to feel like you're behind the curve. But this is worth understanding, because it changes what you need to plan for."
+      },
+      {
+        "type": "h2",
+        "text": "What's Actually Happening"
+      },
+      {
+        "type": "p",
+        "text": "These aren't chatbots anymore. The new wave of agentic AI (fancy term for AI that can make decisions and take actions) can jump on a call, listen to what the customer's actually saying, understand context, and sometimes *resolve the whole thing* without ever transferring someone. We're talking handling billing questions, processing simple requests, troubleshooting basic issues — the stuff that probably eats up like 40% of your inbound volume right now."
+      },
+      {
+        "type": "callout",
+        "text": "AI tools drafting pitch decks still need 3-4 hours of designer finishing to hit boardroom standard — which tells you that AI handles the heavy lifting but humans nail the polish. Same deal with calls: AI handles the volume and routine stuff, your team handles the complex wins."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters to You"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You can handle call spikes without hiring seasonal staff that burns out or leaves halfway through — AI picks up the surge while your team stays sane",
+          "Your people stop drowning in repetitive calls and actually get to do the work that makes customers feel cared for",
+          "You get better insights into what customers actually need because AI is handling the routine stuff and flagging the patterns",
+          "It's cheaper than you think, especially compared to the cost of turnover and training new agents every few months"
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The Real Talk"
+      },
+      {
+        "type": "p",
+        "text": "Here's what I want you to know though: this isn't a \"rip out everything and go all-in on AI\" situation. The smartest move is figuring out which calls AI should handle (the routine stuff, the high-volume low-complexity things) and which ones your team should absolutely own (angry customers, complex issues, anything that needs a human touch). It's about working *together*, not AI replacing people. Your team becomes the expert responders, not the first line of defense for every single call."
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Start by mapping out your actual call volume right now. What percentage of calls are people asking the same questions over and over? That's your AI sweet spot. Talk to your contact center provider about what agentic AI options exist in your current system — don't assume you need to rip and replace everything. And be real with your team about what's coming. People worry less when they know you're planning to make their job *better*, not replace them. Because you are."
+      }
+    ]
+  },
+  {
     "slug": "daily-brew-your-customers-are-hanging-up-before-you-even-answer-heres-w-2026-12-07",
     "title": "Your Customers Are Hanging Up Before You Even Answer — Here's Why",
     "excerpt": "Call handling isn't just about picking up the phone anymore — it's about knowing *why* people are calling and what happens when you miss it.",
