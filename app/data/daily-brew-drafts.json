@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-phone-system-contract-might-be-costing-you-moneyheres-h-2026-12-11",
+    "title": "Your Phone System Contract Might Be Costing You Money—Here's How to Catch It",
+    "excerpt": "Before you renew that VoIP deal, there's a checklist you need to run through—and most small business owners have no idea they're leaving cash on the table.",
+    "category": "Daily Brew",
+    "date": "December 11, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So here's something that caught my eye today: a lot of small business owners are just... renewing their phone system contracts without actually looking at what they're paying for. Like, they get the renewal notice, sign it, and move on. And honestly? That's how you end up paying for ten licenses when you're only using six, or missing out on features that could actually save you time."
+      },
+      {
+        "type": "p",
+        "text": "The thing is, your business phone system is one of those things that *should* get audited every couple years—especially before you sign that renewal paperwork. Because providers are counting on the fact that you're busy and probably not going to dig into the details. I know that sounds cynical, but it's just how contracts work."
+      },
+      {
+        "type": "h2",
+        "text": "What You're Actually Looking at When You Renew"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Unused licenses and seats—you might have people who left months ago still taking up a license slot",
+          "Missing E911 compliance verification—this is a big one, and it's easy to overlook until something goes wrong",
+          "Pricing changes that snuck in—providers sometimes adjust rates between contracts, and you might not catch it until you're already locked in",
+          "Features you're not using—some plans bundle stuff you don't need, and you could be on a cheaper tier",
+          "Service level agreements (SLAs) that don't match your actual needs—do you really need 99.99% uptime, or would 99.5% work fine and save you money?"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Most businesses waste between 15–30% of their communications budget on redundant licenses, unused features, or service tiers they don't actually need."
+      },
+      {
+        "type": "h2",
+        "text": "The Practical Checklist Before You Sign Anything"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Count actual users—not theoretical users. Who's actually on the phone system right now? Do that audit first.",
+          "Check which features your team is actually using—call recording, call forwarding, integrations with your CRM? If you're not using it, you shouldn't pay for it.",
+          "Verify E911 compliance—call your provider and confirm that emergency services routing is set up correctly. Don't assume it's automatic.",
+          "Compare the renewal price to what new customers pay—sometimes new customer pricing is way better than renewal pricing. If it is, that's leverage.",
+          "Ask about contract flexibility—can you go month-to-month instead of locking in for two years? Or get a shorter trial period for new features?"
+        ]
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Don't just accept the renewal terms they send you. Call the account rep and tell them you're doing a full audit before renewing. Mention that you're comparing options. Seriously—providers will often negotiate on price, features, or contract length if they know you're actually paying attention. You have more power here than you think. And if they won't work with you? That's actually useful information too."
+      },
+      {
+        "type": "p",
+        "text": "The bottom line: spend 90 minutes on this audit before renewal time, and you could save anywhere from a few hundred to a few thousand dollars a year. That's time actually worth spending. Your future self will thank you."
+      }
+    ]
+  }
+]
