@@ -1,5 +1,61 @@
 [
   {
+    "slug": "daily-brew-your-teams-biggest-customer-complaint-and-why-your-phone-sys-2026-12-17",
+    "title": "Your Team's Biggest Customer Complaint (And Why Your Phone System Might Be the Culprit)",
+    "excerpt": "Turns out when customers hang up angry, it's often something completely fixable on your end — and it usually happens before anyone even picks up the phone.",
+    "category": "Daily Brew",
+    "date": "December 17, 2026",
+    "readTime": "3 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So I've been digging through what's been making business owners pull their hair out lately, and there's this one thing that keeps popping up: customers are hanging up. Like, they're literally giving up and calling your competitor instead. And the crazy part? A lot of the time it has nothing to do with your actual business or your team's skills. It's the phone experience itself."
+      },
+      {
+        "type": "p",
+        "text": "Here's what I'm seeing: small business owners set up their phone system once and then kind of... forget about it. Meanwhile, their customers are experiencing something that feels broken or frustrating from the second they dial. Long wait times. Getting transferred around. Voicemail systems that feel like a maze. The phone is supposed to be the easiest way to reach you, but instead it's often the most annoying."
+      },
+      {
+        "type": "h2",
+        "text": "The Real Cost of a Bad Phone Experience"
+      },
+      {
+        "type": "p",
+        "text": "Let's be honest: your customer doesn't have patience for a complicated phone system. They've got options. They called you because they needed something *right now*, and if your phone system makes them work for it, they'll just hang up and try someone else. And they won't tell you they did it — you'll just notice the revenue didn't come through."
+      },
+      {
+        "type": "callout",
+        "text": "Studies show that calls are still how most customers prefer to reach businesses. But they're also the fastest way to lose them if something feels off."
+      },
+      {
+        "type": "h2",
+        "text": "What's Actually Going Wrong (and How to Fix It)"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Long hold times with no feedback — customers don't know if they're stuck or if you're actually helping. Add a callback option or at least let them know their estimated wait.",
+          "Transfers that make them repeat themselves — every time a customer has to explain their problem again, you're losing them. Make sure your team has context before the transfer happens.",
+          "Voicemail that nobody listens to — seriously, check your voicemail. If you're not calling people back within an hour, that's a problem. Consider voicemail-to-text so it doesn't get lost.",
+          "No after-hours option at all — people call outside business hours. At minimum, have a voicemail that says when you'll call them back, or use an automated agent to capture info for the first thing Monday morning."
+        ]
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Start by actually calling your own business from a customer's perspective. Go through the whole thing. How many steps does it take to reach a human? How long does it take? Does your voicemail system make sense? Is there a voicemail at all? If you wouldn't want to do it twice, your customer definitely won't. Then fix the worst part first."
+      },
+      {
+        "type": "p",
+        "text": "The good news is that this stuff is totally fixable. Modern phone systems (whether you're using cloud-based VoIP or just upgrading your current setup) have built-in features that handle a lot of this automatically — callback options, call routing that actually works, voicemail transcription, automated greetings that set expectations. You don't need to overhaul everything. You just need to pay attention."
+      },
+      {
+        "type": "p",
+        "text": "Your phone system is often the first impression a customer has of your business. Make sure it's one they actually want to repeat."
+      }
+    ]
+  },
+  {
     "slug": "daily-brew-your-ai-receptionist-isnt-going-to-steal-your-job-but-it-mig-2026-12-16",
     "title": "Your AI Receptionist Isn't Going to Steal Your Job (But It Might Answer Your Phones Better Than You)",
     "excerpt": "AI voice agents are finally good enough to actually use, and small businesses are starting to notice — here's what that means for you.",
