@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-customers-are-hanging-upand-we-know-why-2026-12-18",
+    "title": "Your Customers Are Hanging Up—And We Know Why",
+    "excerpt": "One stat is blowing up the VoIP world right now, and if you're missing calls, this is probably why.",
+    "category": "Daily Brew",
+    "date": "December 18, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So here's what's been making waves in the VoIP and contact center world lately—there's this whole conversation happening about why customers just... hang up. And I'm not talking about people being rude. I'm talking about legitimate calls that never connect, ring systems that frustrate people, and businesses that are basically leaving money on the table without even realizing it."
+      },
+      {
+        "type": "p",
+        "text": "The thing is, most small business owners I talk to don't think about this until it becomes a problem. You're focused on running the business, not on the mechanics of how calls land. But your phone system? That's literally your first impression. It's where customers decide whether they're staying or going."
+      },
+      {
+        "type": "h2",
+        "text": "What's Actually Happening"
+      },
+      {
+        "type": "p",
+        "text": "The industry is talking a lot right now about contact center infrastructure—the actual machinery that makes calls work. We're talking about call routing (sending calls to the right person), call recording (for quality and training), and reporting systems (so you can see what's actually going on). But here's the problem: a lot of small businesses are either using systems that are way too complicated for their size, or they're using old tech that wasn't designed for how people actually communicate now."
+      },
+      {
+        "type": "callout",
+        "text": "Missed calls cost money. And not just a little. When a customer can't reach you, they reach your competitor instead. The stats on after-hours demand are wild—people are calling outside business hours more than ever, and if you're not set up for that, you're losing them."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters to You Specifically"
+      },
+      {
+        "type": "list",
+        "items": [
+          "If your phone system feels clunky or outdated, customers notice. They notice immediately.",
+          "Remote teams need systems that actually work from anywhere—not just systems that claim to, but ones that actually do.",
+          "Customers now expect to reach you via text, email, chat, or phone. If you're only set up for phone calls, you're missing people.",
+          "Bad call experiences are like a leak in your roof. You don't notice until something's already damaged."
+        ]
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Here's what I'd actually do: First, test your own system. Call your business from a different phone. How many rings? Does it sound professional? Can you easily transfer or leave a message? Second, ask yourself: can your customers reach you the way they want to—phone, text, email? If the answer is 'kind of' or 'we're working on it,' you're losing people. Third, if you've got a team answering phones, ask them what's frustrating. They'll tell you exactly what's broken. Then fix it. The good news? Modern phone systems are way simpler and cheaper than they used to be. You don't need enterprise-level complexity. You just need something that works reliably and lets customers reach you."
+      },
+      {
+        "type": "p",
+        "text": "The whole industry right now is focused on one thing: making sure your customers can actually get in touch with you, stay on the line, and have a good experience doing it. Because if they can't? They've already got their phone in their hand, and they know exactly where to find someone who can."
+      }
+    ]
+  }
+]
