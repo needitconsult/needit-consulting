@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-customers-are-hanging-up-before-you-even-answer-heres-w-2026-12-21",
+    "title": "Your Customers Are Hanging Up Before You Even Answer — Here's Why",
+    "excerpt": "Missed calls are costing you real money, and most small businesses don't realize how fixable this problem actually is.",
+    "category": "Daily Brew",
+    "date": "December 21, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So I've been digging into some recent data on answering service trends, and there's this thing that keeps showing up: businesses are losing customers on the phone before they ever get a chance to actually talk to someone. I know, I know — you're already juggling a million things. But this one's worth paying attention to because it's literally money walking out the door."
+      },
+      {
+        "type": "h2",
+        "text": "The Real Cost of That Missed Call"
+      },
+      {
+        "type": "p",
+        "text": "Here's what the numbers are showing us: when customers call and get stuck in hold loops, long wait times, or worse — just get sent to voicemail — a huge chunk of them don't call back. They text a competitor instead. Or leave a one-star review. Or just move on. And you never even knew they existed."
+      },
+      {
+        "type": "callout",
+        "text": "The gap between how important customers think that first call experience is and how polished most small businesses actually make it? It's wild. And it's hurting you."
+      },
+      {
+        "type": "h2",
+        "text": "What's Actually Going Wrong"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You're answering, but it takes too long — customers have zero patience for that",
+          "Your team is so busy they can't pick up everything, so calls fall through",
+          "Nobody knows how to handle calls that come in after hours or on weekends",
+          "Customers hit your voicemail and have no idea when (or if) you'll call back",
+          "You're not tracking which calls you're missing or why — so you can't fix it"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The thing is, this isn't some massive infrastructure problem. It's usually just that your phone system isn't working as hard as your team is. You need tools that can actually answer calls fast, route them to the right person, and make sure nothing just disappears into the void."
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Start here: Look at your missed call data. Actually count them. How many calls came in that nobody picked up? How many went to voicemail? Once you see the real number, you'll understand why this matters. Then? Talk to your phone provider about call routing, after-hours coverage options, and ways to track what's happening. You might be surprised how many of your problems can be solved with features you don't even know you have."
+      },
+      {
+        "type": "p",
+        "text": "The businesses winning right now aren't the ones with the fanciest setups. They're the ones that made sure every single call gets answered by a human (or at least routed somewhere useful) within a reasonable timeframe. That's it. Simple, but it makes all the difference."
+      }
+    ]
+  }
+]
