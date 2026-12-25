@@ -1,1 +1,63 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-ai-phone-system-is-about-to-get-way-smarter-and-you-nee-2026-12-25",
+    "title": "Your AI Phone System Is About to Get Way Smarter (And You Need to Decide What to Do With It)",
+    "excerpt": "AI isn't just answering calls anymore — it's handling entire customer problems on its own. Here's what that means for your business and how to actually use it.",
+    "category": "Daily Brew",
+    "date": "December 25, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So here's what's been brewing in the VoIP world: AI voice agents have stopped being a nice-to-have thing and started becoming the actual default. And I'm not talking about those robotic menu systems that make you want to throw your phone. I mean AI that can actually understand what your customer needs, solve their problem, AND know when to hand them off to a real human. It's genuinely different now."
+      },
+      {
+        "type": "p",
+        "text": "The big conversation happening right now isn't \"should we use AI?\" anymore — it's \"what should we let AI handle, and what stays with our team?\" And honestly, that's a way more useful question for your business."
+      },
+      {
+        "type": "h2",
+        "text": "What's Actually Changed"
+      },
+      {
+        "type": "list",
+        "items": [
+          "AI can now handle entire customer requests end-to-end — not just route calls or take messages",
+          "It understands context better, so it doesn't make customers repeat themselves three times",
+          "It knows its own limits and routes to humans when it should, instead of frustrating everyone",
+          "It's getting integrated into systems your team already uses (CRM, ticketing, all of it)",
+          "The barrier to entry is lower than it's ever been — you don't need massive infrastructure"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "The real shift: Companies are moving from \"AI pilot projects\" to \"what percentage of our customer issues should AI actually resolve?\" This is the actual strategic question."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Matters to You Specifically"
+      },
+      {
+        "type": "p",
+        "text": "Let's be real — if you're running a small business, you're probably stretched thin on customer support. You've got maybe one or two people handling calls, emails, and everything else. AI handling your routine stuff (password resets, appointment scheduling, basic billing questions, order status checks) doesn't mean firing anyone. It means your team stops drowning in repetitive questions and can actually help with the stuff that needs a real person — complaints, complex issues, relationships."
+      },
+      {
+        "type": "p",
+        "text": "Plus, your customers increasingly expect this. They'd rather chat with an AI and get their thing resolved at 11 PM than wait until your team is in tomorrow morning. That's not asking too much anymore — that's just standard."
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Don't get paralyzed trying to implement AI for everything. Start by mapping out the calls and messages your team handles most. Those repetitive, straightforward requests? That's your starting point. Figure out which 20% of your volume could be handled by AI with zero impact on quality. Then actually try it. You'll learn way more from testing than from planning."
+      },
+      {
+        "type": "h2",
+        "text": "The One Thing to Actually Do Right Now"
+      },
+      {
+        "type": "p",
+        "text": "Have a conversation with your team about what they're tired of handling. Seriously — ask them what calls or messages feel like a waste of their brain. That's your answer. Those are the things AI should take. And get your team involved in the decision, because they're the ones who'll make it work (or not). When people feel heard, they're way more likely to embrace the tool instead of fighting it."
+      }
+    ]
+  }
+]
