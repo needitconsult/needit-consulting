@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-ai-customer-service-strategy-starts-now-not-in-2027-2026-12-26",
+    "title": "Your AI Customer Service Strategy Starts NOW (Not in 2027)",
+    "excerpt": "Everyone's talking about AI agents handling customer calls next year, but here's what actually matters: you need to decide TODAY which customers to hand off to AI and which ones stay with humans.",
+    "category": "Daily Brew",
+    "date": "December 26, 2026",
+    "readTime": "3 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "Alright, so there's a lot of noise right now about AI taking over customer service by 2027, and I get it — it's intimidating. But here's the thing that actually matters: the companies winning this transition aren't waiting until next year to figure it out. They're making decisions RIGHT NOW about where AI actually helps and where it tanks the whole experience."
+      },
+      {
+        "type": "p",
+        "text": "Let me break down what's actually happening. AI voice agents are getting legitimately good at handling straightforward stuff — password resets, billing questions, appointment scheduling. The temptation is to throw all of that at AI and watch your team get smaller. But that's not the move. The real move is being strategic about WHICH customer interactions you hand to AI and which ones you absolutely keep human."
+      },
+      {
+        "type": "h2",
+        "text": "Why Your Customer Type Matters More Than The Technology"
+      },
+      {
+        "type": "p",
+        "text": "Here's what I'm seeing: businesses that are pulling this off have done something simple but crucial. They've mapped out their customer calls and asked: 'Which of these interactions does my customer actually WANT to handle with AI?' Because spoiler alert — not everyone does. Some customers will happily talk to an AI bot. Others will immediately ask for a human, feel frustrated, and then resent you for wasting their time."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Routine requests (like 'I need a receipt sent') work great with AI — people expect efficiency here",
+          "Issues requiring judgment or empathy (like complaints or complex problems) absolutely need humans — getting this wrong tanks loyalty",
+          "First-call resolution matters: if your AI can't actually solve it, you're burning customer patience by transferring them to a human who now has to start over"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "The painful truth: 35,000+ customer reviews show that people DON'T leave because of AI. They leave because AI sent them in circles. One clear handoff to a human who can actually help? That's what keeps them around."
+      },
+      {
+        "type": "h2",
+        "text": "What You Should Actually Do Before 2027"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Listen to 20–30 of your actual customer calls — not the script version, the real messy ones — and sort them into 'AI could handle this easily' vs. 'this needs human judgment'",
+          "Be honest about whether your team can handle the volume if fewer calls get resolved by AI. If you're understaffed now, adding AI complexity just spreads your people thinner",
+          "Test it with a small group before going all-in. Use one VoIP system's AI tools, run a pilot, track what actually works. This isn't a big commitment — it's a check-in"
+        ]
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "Don't rush into this because you feel like you're 'supposed to.' The companies crushing it in 2027 aren't the ones that deployed AI fastest — they're the ones who built a system that knows when to use it and when to get a human on the line fast. Your customers care about one thing: getting their problem solved with dignity. AI is a tool for that, not a replacement for thinking. Start small, listen to what actually happens, and scale up only when it's clearly making your customers happier, not just cheaper to serve."
+      }
+    ]
+  }
+]
