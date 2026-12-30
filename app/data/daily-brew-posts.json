@@ -1,5 +1,61 @@
 [
   {
+    "slug": "daily-brew-your-phone-system-is-about-to-get-a-lot-smarter-and-you-shou-2026-12-30",
+    "title": "Your Phone System Is About to Get a Lot Smarter (And You Should Care)",
+    "excerpt": "AI receptionists aren't science fiction anymore — they're here, they're practical, and they're changing how small businesses actually answer the phone.",
+    "category": "Daily Brew",
+    "date": "December 30, 2026",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So here's what's been happening quietly in the background: AI voice agents have stopped being a weird gimmick and started becoming an actual tool that real businesses are using to, you know, answer their phones. And I'm not talking about some dystopian robot future. I'm talking about something that could genuinely solve one of your biggest operational headaches right now."
+      },
+      {
+        "type": "p",
+        "text": "The thing that's shifted is that these systems have gotten *actually good* at handling real conversations. They understand context. They know when to transfer a call to a human. They don't sound like a robot reading a script from 2004. And — this is the part that matters for you — they can work 24/7 without you hiring someone to work the night shift."
+      },
+      {
+        "type": "h2",
+        "text": "Who's This Actually For?"
+      },
+      {
+        "type": "p",
+        "text": "Let's be real: not every business needs this. But if you're in real estate, law, contracting, or any service business where leads come in through phone calls, missed calls literally cost you money. When someone calls at 3 AM and you don't pick up, you don't just lose that call — you lose the person who was actually ready to hire you *right then*."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Real estate agents and brokers — capture leads 24/7, even when you're showing properties",
+          "Law firms — screen intake calls, ask qualifying questions, make sure confidentiality is handled right",
+          "Contractors and home service businesses — get info from callers before your team even wakes up",
+          "Professional service firms — triage calls so your actual people only spend time on qualified leads"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Here's the number that matters: One missed lead in real estate? That's easily $3,000–$10,000 in lost commission. AI receptionists cost a fraction of that per month."
+      },
+      {
+        "type": "h2",
+        "text": "The Real Talk: What You Actually Need to Think About"
+      },
+      {
+        "type": "p",
+        "text": "If you're in an industry with privacy stuff (hello, law firms), you need to make sure whatever system you pick actually respects confidentiality guardrails. It's not optional. Same thing if you're handling sensitive client info — you want to know exactly what data is being stored and where."
+      },
+      {
+        "type": "p",
+        "text": "And here's the thing nobody talks about: a cheap AI receptionist that sounds robotic or answers calls badly is *worse* than no receptionist at all. It makes you look bad. So if you're going to do this, you need to actually listen to how it sounds and test it with real calls first."
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "If you're losing calls or paying someone $30k/year to answer the phone, have a conversation with your IT person or us about what AI receptionists can actually do for your specific business. Test one out on a non-critical line first. See how it handles your actual call patterns. Then decide. This is real infrastructure now, not future tech. And yeah, it might actually save you money while making you look more professional. That's not nothing."
+      }
+    ]
+  },
+  {
     "slug": "daily-brew-your-ai-receptionist-might-be-costing-you-money-heres-why-2026-12-29",
     "title": "Your AI Receptionist Might Be Costing You Money (Here's Why)",
     "excerpt": "Real estate agents are losing commissions to AI, and it's not because the tech is bad — it's because they're using it wrong.",
