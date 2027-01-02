@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "slug": "daily-brew-your-phone-system-isnt-just-about-phones-anymoreand-thats-ac-2027-01-02",
+    "title": "Your Phone System Isn't Just About Phones Anymore—And That's Actually Good News",
+    "excerpt": "The line between a business phone system and a full customer service platform just got really blurry, and small businesses are quietly winning because of it.",
+    "category": "Daily Brew",
+    "date": "January 2, 2027",
+    "readTime": "2 min read",
+    "content": [
+      {
+        "type": "p",
+        "text": "So I've been watching this thing happen in the VoIP world, and it's kind of wild how many small business owners don't realize their phone system decision today is actually way bigger than just \"which company answers the phone better.\" The whole industry is shifting from \"here's your phone line\" to \"here's your entire customer conversation hub,\" and the options are getting really different depending on what you actually need."
+      },
+      {
+        "type": "h2",
+        "text": "What's Actually Changing Right Now"
+      },
+      {
+        "type": "p",
+        "text": "For years, there were basically two buckets: UCaaS (Unified Communications as a Service) was for internal team stuff—calling, video meetings, chat, file sharing. CCaaS (Contact Center as a Service) was for customer-facing operations. Nice and clean. Except... it's not anymore. The platforms are bleeding into each other, and frankly, that's making life easier for small businesses that don't have separate teams for \"internal comms\" and \"customer service.\""
+      },
+      {
+        "type": "p",
+        "text": "What you're seeing now is that companies are building platforms that do both at once. Your team can use it for internal collaboration AND it can handle customer calls, SMS, chat, voicemail—all in one place. That sounds simple until you realize how much time and money you usually waste switching between three different tools."
+      },
+      {
+        "type": "h2",
+        "text": "Why This Actually Matters to You"
+      },
+      {
+        "type": "list",
+        "items": [
+          "You're probably paying for separate tools right now when you could consolidate—that's money and complexity you don't need",
+          "Your team gets smarter faster when everyone's working in the same system instead of juggling platforms",
+          "AI features (like auto-attendants and call routing that actually works) are getting way better when they're built into one platform instead of bolted on top",
+          "When a customer calls, your whole context—chat history, previous tickets, notes—can actually be there waiting, not scattered across five systems"
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Small businesses are switching away from traditional phone systems almost twice as fast as they were three years ago. The platform consolidation thing? It's the reason why."
+      },
+      {
+        "type": "h2",
+        "text": "How to Actually Think About This"
+      },
+      {
+        "type": "p",
+        "text": "Here's the thing: don't pick based on what the vendor calls it. \"Is it UCaaS or CCaaS?\" is actually the wrong question. Better question: Does it do what your business actually needs without forcing you to pay for stuff you'll never use? Can your team actually learn it, or will it sit there looking pretty while everyone keeps using their old ways? Does it work with the tools you already depend on?"
+      },
+      {
+        "type": "tip",
+        "label": "Intecha's Take",
+        "text": "When you're looking at new systems, stop thinking in buckets. Start with: What's breaking right now? Is it that customers can't reach you? Your team can't collaborate? You're juggling too many apps? That answer tells you what you actually need. Then find the platform that solves that without becoming a 30-tool nightmare. The consolidation trend is real and it's good—but only if you're consolidating toward something that actually fits your business, not just because it sounds efficient."
+      }
+    ]
+  }
+]
